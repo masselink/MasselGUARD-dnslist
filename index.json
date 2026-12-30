@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-30",
+  "version": "2026-12-30.2",
   "providers": [
     "adguard",
     "applied-privacy",
@@ -13,7 +13,6 @@
     "ffmuc",
     "google",
     "libredns",
-    "mullvad",
     "nextdns",
     "opendns",
     "quad9",
