@@ -2,14 +2,15 @@
   "schemaVersion": 1,
   "provider": "Applied Privacy",
   "website": "https://applied-privacy.net/",
+  "privacyPolicy": "https://applied-privacy.net/privacy-policy/",
   "country": "AT",
   "servers": [
     {
       "id": "applied-privacy",
       "name": "Applied Privacy DNS",
-      "description": "Resolver run by a non-profit foundation in Vienna. Answers encrypted queries only and does not block anything.",
+      "description": "Resolver run by a non-profit foundation in Vienna. Answers encrypted queries only and does not block anything. States that it does not log queries or IP addresses.",
       "blocks": [],
-      "logging": "unknown",
+      "logging": "none",
       "v4": [
         "146.255.56.98"
       ],

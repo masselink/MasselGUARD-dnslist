@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "provider": "DNS4EU",
   "website": "https://www.joindns4.eu/",
-  "privacyPolicy": "https://www.joindns4.eu/privacy",
+  "privacyPolicy": "https://legal-documents-dns4eu.s3.fr-par.scw.cloud/DNS4EU-Public-DNS-Resolver-policy-2025.pdf",
   "servers": [
     {
       "id": "dns4eu-protective",
