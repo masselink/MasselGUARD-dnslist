@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "provider": "Digitale Gesellschaft",
+  "website": "https://www.digitale-gesellschaft.ch/dns/",
+  "privacyPolicy": "https://dns.digitale-gesellschaft.ch/",
+  "country": "CH",
+  "servers": [
+    {
+      "id": "digitale-gesellschaft",
+      "name": "Digitale Gesellschaft DNS",
+      "description": "Resolver run by a Swiss non-profit digital rights organisation. Does not block anything and states that it does not log IP addresses or domain names. Answers encrypted queries only.",
+      "blocks": [],
+      "logging": "none",
+      "v4": [
+        "185.95.218.42",
+        "185.95.218.43"
+      ],
+      "v6": [
+        "2a05:fc84::42",
+        "2a05:fc84::43"
+      ],
+      "encryptedOnly": true,
+      "doh": "https://dns.digitale-gesellschaft.ch/dns-query"
+    }
+  ]
+}

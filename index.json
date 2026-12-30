@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-30.2",
+  "version": "2026-12-30.3",
   "providers": [
     "adguard",
     "applied-privacy",
@@ -8,6 +8,7 @@
     "cleanbrowsing",
     "cloudflare",
     "controld",
+    "digitale-gesellschaft",
     "dns-sb",
     "dns4eu",
     "ffmuc",
